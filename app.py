@@ -14,8 +14,8 @@ from openai import OpenAI
 
 # --- CREDENTIALS & FILES ---
 OPENROUTER_API_KEY = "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"
-# Best free model on OpenRouter as of Nov 2026 — fast, reliable JSON output
-FREE_MODEL = "nvidia/nemotron-3.5-lightning:free"
+# OpenRouter Free Models Router — automatically picks an available free model
+FREE_MODEL = "openrouter/free"
 
 CONFIG_FILE = Path("curator_config.json")
 HISTORY_FILE = Path("posted_history.json")

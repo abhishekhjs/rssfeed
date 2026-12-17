@@ -17,4 +17,4 @@ streamlit run app.py
 ```
 
 ## Model
-Uses `nvidia/nemotron-3.5-lightning:free` via [OpenRouter](https://openrouter.ai) (free tier).
+Uses `openrouter/free` via [OpenRouter](https://openrouter.ai) (auto-selects an available free-tier model).
